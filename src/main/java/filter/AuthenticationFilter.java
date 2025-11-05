@@ -21,6 +21,9 @@ public class AuthenticationFilter implements Filter {
         System.out.println("AuthenticationFilter initialized");
     }
 
+    //Rubal
+    //Kaul
+    
     @Override
     public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain)
             throws IOException, ServletException {
@@ -48,6 +51,9 @@ public class AuthenticationFilter implements Filter {
         }
     }
 
+    //Rubal
+    //Kaul
+    
     @Override
     public void destroy() {
         System.out.println("AuthenticationFilter destroyed");
